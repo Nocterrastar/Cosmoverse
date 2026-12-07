@@ -344,4 +344,3 @@ document.addEventListener("DOMContentLoaded", () => {
 
   console.log("COSMOVERSE iniciado. Explore além do conhecido.");
 });
-      
